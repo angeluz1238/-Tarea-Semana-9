@@ -1,0 +1,17 @@
+Explica brevemente qué función cumple cada uno. Cada explicación debe tener 2 o 3 líneas:
+
+Sistema operativo : Es el programa principal del computador. 
+Es el que manda en la compu (Windows, Linux,etc) y maneja la memoria y el procesador. 
+Gracias a él, Node.js y nuestro proyecto pueden funcionar.
+
+Node.js:Es lo que nos permite usar JavaScript fuera del navegador, directo en la compu.
+Funciona como un motor que traduce nuestro código JS para que el sistema operativo lo entienda y lo pueda ejecutar como un servidor.
+
+Aplicación server.js:Es el archivo principal donde está el código del servidor. Ahí escribimos lo que debe hacer la aplicación 
+y cómo responder cuando un usuario hace una petición.
+
+Puerto:Es un número que utiliza el servidor para comunicarse con los usuarios. 
+Por ejemplo, el puerto 3000 permite acceder a la aplicación desde el navegador.
+
+Logs:Son como una bitácora del servidor donde queda anotado todo lo que hace el programa. 
+Ayudan a saber si el servidor está funcionando bien, qué acciones realizó y si ocurrió algún error para poder solucionarlo.
